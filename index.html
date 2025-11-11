@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taller Magico</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="contenedores" id="inventario">
+        <h1>INVENTARIO</h1>
+        <div class="arrastrable madera" id="madera1" draggable="true">Madera</div>
+        <div class="arrastrable hierro" id="hierro1" draggable="true">Hierro</div>
+        <div class="arrastrable madera" id="madera2" draggable="true">Madera</div>
+        <div class="arrastrable hierro" id="hierro2" draggable="true">Hierro</div>
+        <div class="arrastrable polvora" id="polvora1" draggable="true">Polvora</div>
+        <div class="arrastrable polvora" id="polvora2" draggable="true">Polvora</div>
+        <div class="arrastrable polvora" id="polvora3" draggable="true">Polvora</div>
+    </div>
+    <div class="contenedores" id="mesaMezclas">
+        <h1>MESAS DE MEZCLA</h1>
+        <div class="mesa dropzone" id="forja"> <img src="imagenes/forja.jpg">Forja</div>
+        <div class="mesa dropzone" id="carpinteria"><img src="imagenes/carpinteria.png">Carpinteria</div>
+        <div class="mesa dropzone" id="alquimia"><img src="imagenes/alquimia.png">Alquimia</div>
+    </div>
+    <div class="contenedores" id="objetos">
+        <h1>USABLES</h1>
+        <div class="usable" id="lingote">
+            <img src="imagenes/lingotes.webp">
+            Lingote de acero 
+            <div id="contadorlingote" class="contador">0</div>
+        </div>
+        <div class="usable" id="flecha">
+            <img src="imagenes/flechas.png">
+            Flechas
+            <div id="contadorflecha" class="contador">0</div>
+        </div>
+        <div class="usable" id="bomba">
+            <img src="imagenes/bomba.webp">
+            Bombas 
+            <div id="contadorbomba" class="contador">0</div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
